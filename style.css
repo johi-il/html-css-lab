@@ -1,18 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+card{
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 400px;
+    text-align: center;
+}
+body{
+    background-color: rgb(88, 36, 112);
+    color: white;
+    font-family: 'Caveat', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
 h1{
     color: rgb(21, 255, 0);
     font-style: italic;
-    text -align: center;
-    font-size: 50px
-    font-color: white;
+    text-align: center;
+    font-size: 50px;
+    color : white;
 }
 
-p[
-    font-style : serif;
-    font size: 20px;
+p {
+    font-family: serif;
+    font-size: 20px;
     text-align: center;
-]
+}
 a{
-    text-decoration: ; text-underline-offset: 3px;
+    text-decoration: ; text-underline-offset: 3px;none;
     margin: 20px;
     font-size: 30px;
     color: rgb(255, 0, 0);
@@ -23,4 +45,18 @@ img{
     border-radius: 50%;
     object-fit: cover;
     border:3px solid rgb(15, 15, 24);
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(6, 0, 8);
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    color: white;
+    width: 24px;
+    height: 24px;
 }
